@@ -345,8 +345,9 @@ const backLink = '/';
 		cleanupIsland?.();
 		cleanupIsland = null;
 
-		const island = document.getElementById('floating-island');
-		if (!island) return;
+		const islandEl = document.getElementById('floating-island');
+		if (!islandEl) return;
+		const island = islandEl;
 		const ghosts = Array.from(document.querySelectorAll<HTMLElement>('.ghost-island'));
 		const mobileQuery = window.matchMedia('(max-width: 720px)');
 		const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');

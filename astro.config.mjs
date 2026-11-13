@@ -49,6 +49,11 @@ const blogLastmod = getBlogLastmodMap();
 export default defineConfig({
   site: "https://bloggydoggy.com",
   output: "static",
+  // Real 301s: on static output middleware never runs for paths that have
+  // no page, so the redirect has to live here (the adapter emits _redirects).
+  redirects: {
+    "/blog": { status: 301, destination: "/" },
+  },
   // Astro 7 defaults this to 'jsx' (strips newline-containing whitespace between
   // inline elements rather than collapsing it to a space). Pinned to the v6
   // behaviour so the v7 upgrade is byte-identical in rendered text.

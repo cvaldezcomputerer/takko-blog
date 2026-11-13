@@ -305,9 +305,10 @@ import SettingsCog from '../settings/SettingsCog.astro';
 			cleanupScroll = null;
 		}
 
-		const header = document.querySelector<HTMLElement>('header');
-		if (!header) return;
-		
+		const headerEl = document.querySelector<HTMLElement>('header');
+		if (!headerEl) return;
+		const header = headerEl;
+
 		function handleScroll() {
 			if (window.scrollY > 50) {
 				header.classList.add('is-scrolled');
@@ -329,9 +330,11 @@ import SettingsCog from '../settings/SettingsCog.astro';
 			cleanupIdleSleep = null;
 		}
 
-		const header = document.querySelector<HTMLElement>('header');
-		const logoLink = document.querySelector<HTMLElement>('.logo-link');
-		if (!logoLink || !header) return;
+		const headerEl = document.querySelector<HTMLElement>('header');
+		const logoLinkEl = document.querySelector<HTMLElement>('.logo-link');
+		if (!logoLinkEl || !headerEl) return;
+		const header = headerEl;
+		const logoLink = logoLinkEl;
 
 		const isLikelyMobile = window.matchMedia('(hover: none), (pointer: coarse)').matches;
 		if (isLikelyMobile) return;

@@ -7,6 +7,7 @@ export async function GET(context) {
 	const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
 		(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 	);
+	if (!context.site) throw new Error('rss.xml needs `site` set in astro.config.mjs');
 	return rss({
 		title: SITE_TITLE,
 		description: SITE_DESCRIPTION,
