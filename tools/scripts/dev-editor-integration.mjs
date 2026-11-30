@@ -2,7 +2,8 @@
 // It injects the editor script into every page under `astro dev` and serves
 // three endpoints: GET source returns a post's raw .mdx, GET images lists the
 // post's image folder for the insert-image picker, and POST save writes edits
-// back. The Cloudflare adapter runs page SSR in workerd (no filesystem), but
+// back. It also serves the before/after page from dev-image-compare.mjs.
+// The Cloudflare adapter runs page SSR in workerd (no filesystem), but
 // the `astro:server:setup` hook runs in the Node dev process and can read and
 // write the real files. We prepend the handler to the Connect middleware stack
 // (unshift) so it runs before Astro's SSR catch-all; using `.use()` appends it,
@@ -11,6 +12,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
+import { handleImageCompare, COMPARE_ENDPOINT } from "./dev-image-compare.mjs";
 
 const BLOG_DIR = () => path.resolve(process.cwd(), "src/content/blog");
 const IMAGE_DIR = () => path.resolve(process.cwd(), "src/assets/images/blog");
@@ -34,6 +36,9 @@ export default function devEditor() {
           /** @type {() => void} */ next
         ) => {
           const [url, query = ""] = (req.url || "").split("?");
+
+          // Before/after page for trial image edits (see dev-image-compare.mjs).
+          if (handleImageCompare(req, res)) return;
 
           /** @param {number} status @param {object} body */
           const json = (status, body) => {
@@ -64,6 +69,7 @@ export default function devEditor() {
 
         server.middlewares.stack.unshift({ route: "", handle: handler });
         console.log("[dev-editor] save endpoint ready at POST " + ENDPOINT);
+        console.log("[dev-editor] image compare page at " + COMPARE_ENDPOINT + "?slug=<post-slug>");
       },
     },
   };

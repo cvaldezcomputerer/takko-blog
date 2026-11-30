@@ -38,6 +38,7 @@ const MODEL_NAMES = {
 	'NIKON D3300': 'Nikon D3300',
 	'Canon PowerShot S90': 'Canon PowerShot S90',
 	'ILCE-6300': 'Sony A6300',
+	'X-T10': 'Fujifilm X-T10',
 };
 
 /** @param {string} raw */
