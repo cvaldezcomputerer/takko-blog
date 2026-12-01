@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 687 508" role="img" aria-label="Takko Blog icon">
-  <g fill="#111111">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 820" role="img" aria-label="Takko Blog icon">
+  <rect width="820" height="820" rx="148" ry="148" fill="#f5f1eb"/>
+  <g fill="#111111" transform="translate(66.5 156)">
     <g id="eyes">
       <path d="M449.18 347.92c-3.87 0-7-3.13-7-7v-65c0-3.86-3.13-7-7-7h-23.79c-3.87 0-7-3.13-7-7v-6c0-3.86 3.13-7 7-7h89.58c3.86 0 7 3.14 7 7v6c0 3.87-3.14 7-7 7h-23.79c-3.87 0-7 3.14-7 7v65c0 3.87-3.13 7-7 7z"/>
       <path d="M239.59 347.92c3.87 0 7-3.13 7-7v-65c0-3.86 3.14-7 7-7h23.79c3.87 0 7-3.13 7-7v-6c0-3.86-3.13-7-7-7h-89.57c-3.87 0-7 3.14-7 7v6c0 3.87 3.13 7 7 7h23.78c3.87 0 7 3.14 7 7v65c0 3.87 3.14 7 7 7z"/>
