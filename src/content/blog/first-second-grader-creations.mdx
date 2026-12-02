@@ -1,92 +1,427 @@
 ---
-title: "1st and 2nd Graders' Creations"
-title_ja: ""
-title_en_simple: ""
-description: ""
-pubDate: "2026-11-30"
-heroImage: "../../assets/images/blog/first-second-grader-creations/DSCF7731.JPG"
-draft: true
+title: "1st & 2nd Grade Art Exhibition"
+title_ja: "1・2年生の美術展"
+title_en_simple: "1st and 2nd Graders' Art"
+description: "Cardboard robots, morning glory wreaths, paper fish and cats, and a newspaper house made by 1st and 2nd graders at Takko Elementary School."
+pubDate: "2026-12-02"
+heroImage: "../../assets/images/blog/first-second-grader-creations/rainbow-over-school.jpg"
+# Reference photos not taken by me -- no camera name in the lightbox.
+cameraExclude:
+  - "socal-elementary-aerial"
+  - "portable-classroom"
 ---
 
 import T from "../../components/i18n/T.astro";
+import Explain from "../../components/content/Explain.astro";
 import Gallery from "../../components/content/Gallery.astro";
+import Quiz from "../../components/content/Quiz.astro";
+import TwoImages from "../../components/content/TwoImages.astro";
+import imgSocalSchool from "../../assets/images/blog/first-second-grader-creations/socal-elementary-aerial.jpg";
+import imgPortable from "../../assets/images/blog/first-second-grader-creations/portable-classroom.jpg";
 
 <T>
   <span slot="en">
-
+    Today I'd like to show what the 1st and 2nd graders have been up to recently
+    at Takko Elementary School. I decided to document them today because they
+    were particularly amazing, so much so a rainbow formed over the school. Also,
+    I was testing out my{" "}
+    <Explain meaning="used, but new to me">new but old camera</Explain>, my Fuji
+    X-T10.
+  </span>
+  <span slot="ja">
+    今日は、田子小学校の1年生と2年生が最近取り組んでいたものを紹介したいと思います。今日の作品が特に素晴らしくて、学校の上に虹がかかったほどだったので、記録に残すことにしました。それに、新しく手に入れた古いカメラ、Fuji X-T10の試し撮りもしていました。
   </span>
   <span slot="en_simple">
-
+    Let's look at the 1st and 2nd graders' art! It's amazing. I took a lot of
+    pictures with my camera. My camera is called the Fuji X-T10. Do you know it?
   </span>
 </T>
 
-{/* Review gallery: every photo, so you can pull keepers up into the post. Delete this block before publishing. */}
+<figure>
+  ![Display tables lined up outside the 1st grade classroom](../../assets/images/blog/first-second-grader-creations/hallway-display-tables.jpg)
+  <figcaption>
+    <T>
+      <span slot="en">The 1st graders' display tables sitting in the hall in front of the open classroom</span>
+      <span slot="ja">開いた教室の前の廊下に並んだ、1年生の展示テーブル</span>
+      <span slot="en_simple">1st graders' art</span>
+    </T>
+  </figcaption>
+</figure>
+
+## <T><span slot="en">Open Classrooms</span><span slot="ja">開かれた教室</span><span slot="en_simple">Open Classrooms</span></T>
+
+<T>
+  <span slot="en">
+    At my elementary school, the classrooms are usually wide open and anyone
+    walking the halls can see what's going on, or look at the art and works on
+    display. As I <Explain meaning="look inside quickly">peek in</Explain> to
+    see what they are working on, the students also take the opportunity to
+    practice their English and say hello and goodbye.
+  </span>
+  <span slot="ja">
+    私の小学校では、教室はたいてい大きく開いていて、廊下を歩いている人なら誰でも中の様子を見たり、飾られている絵や作品を見たりすることができます。私が何を作っているのかのぞき込むと、生徒たちもこの機会に英語を練習して、「ハロー」や「グッバイ」と声をかけてくれます。
+  </span>
+  <span slot="en_simple">
+    At Takko Elementary School, the classrooms are open. I can see the students'
+    art from the hall. They say "Hello!" to me.
+  </span>
+</T>
+
+<T>
+  <span slot="en">
+    This is quite different from where I'm from, the{" "}
+    <Explain meaning="a dry area at high elevation">high desert</Explain> in
+    southern California, where schools are mostly open-air, and classes are
+    spread out and often separated into individual sections or "portables." So
+    it's pretty rare you get a chance to see what each class is up to.
+  </span>
+  <span slot="ja">
+    これは私の出身地である南カリフォルニアの高地砂漠とはかなり違います。そこでは学校はほとんど屋外廊下型で、教室はあちこちに広がっており、それぞれ独立した棟や「ポータブル（仮設教室）」に分かれていることが多いのです。そのため、ほかのクラスが何をしているのかを見る機会はめったにありません。
+  </span>
+  <span slot="en_simple">
+    In my hometown, schools are different. The classrooms are separate
+    buildings. You can't see inside. This one is called a "portable". You can
+    move it around!
+  </span>
+</T>
+
+<TwoImages
+  src1={imgSocalSchool}
+  alt1="Overhead view of Mojave Vista Elementary School in Victorville, California"
+  src2={imgPortable}
+  alt2="A portable classroom building with an exterior ramp"
+/>
+
+<Quiz
+  id="school-indoor-outdoor"
+  question={{
+    en: "Are the schools where you are from indoor or outdoor like mine was?",
+    ja: "あなたの出身地の学校は屋内型ですか、それとも私のように屋外型ですか？",
+    en_simple: "Is your school inside or outside?",
+  }}
+  options={[
+    { en: "Indoor", ja: "屋内型", en_simple: "Inside" },
+    { en: "Outdoor", ja: "屋外型", en_simple: "Outside" },
+    { en: "A mix of both", ja: "両方ミックス", en_simple: "Both" },
+  ]}
+/>
+
+## <T><span slot="en">1st Graders' Creations</span><span slot="ja">1年生の作品</span><span slot="en_simple">1st Graders' Art</span></T>
+
+### <T><span slot="en">Cardboard Projects</span><span slot="ja">段ボールの作品</span><span slot="en_simple">Box Art</span></T>
+
+<T>
+  <span slot="en">
+    Anyways, let's start with the 1st graders. It seems there's been a big theme
+    around cardboard recently. Last time they made treasure boxes, and this time
+    they made various creatures, such as this giraffe.
+  </span>
+  <span slot="ja">
+    とにかく、まずは1年生から見ていきましょう。最近は段ボールを使った工作が大きなテーマになっているようです。前回は宝箱を作っていましたが、今回はこのキリンのようないろいろな生き物を作りました。
+  </span>
+  <span slot="en_simple">
+    First, the 1st graders! They made animals from cardboard boxes. Look at this
+    giraffe!
+  </span>
+</T>
+
+<figure>
+  ![A tall giraffe made out of stacked cardboard boxes](../../assets/images/blog/first-second-grader-creations/cardboard-giraffe.jpg)
+  <figcaption>
+    <T>
+      <span slot="en">A cardboard giraffe</span>
+      <span slot="ja">段ボールのキリン</span>
+      <span slot="en_simple">A giraffe!</span>
+    </T>
+  </figcaption>
+</figure>
+
+<T>
+  <span slot="en">
+    There also seem to be small scenes like a karaoke shop, and various robots,
+    or perhaps people. Maybe I should have actually asked what these were, or
+    just read the labels on them, but I feel like not knowing is more fun. It's{" "}
+    <Explain meaning="can be understood in different ways">open to interpretation</Explain>!
+  </span>
+  <span slot="ja">
+    カラオケ屋さんのような小さな場面や、いろいろなロボット、あるいは人間のような作品もあるみたいです。本当はこれが何なのか聞いたり、付いているラベルを読んだりしたほうがよかったのかもしれませんが、知らないほうが面白い気がします。解釈は自由ですね！
+  </span>
+  <span slot="en_simple">
+    They also made shops and robots. I didn't ask what everything is. It's fun to
+    guess.
+  </span>
+</T>
+
+<figure>
+  ![Cardboard creations including a karaoke place](../../assets/images/blog/first-second-grader-creations/cardboard-karaoke-place.jpg)
+  <figcaption>
+    <T>
+      <span slot="en">Bottom right: "Karaoke place" (student's title)</span>
+      <span slot="ja">右下：「カラオケやさん」（生徒のタイトル）</span>
+      <span slot="en_simple">"Karaoke place"</span>
+    </T>
+  </figcaption>
+</figure>
+
+<figure>
+  ![A robot built out of snack and tissue boxes](../../assets/images/blog/first-second-grader-creations/cardboard-robot.jpg)
+  <figcaption>
+    <T>
+      <span slot="en">"My robot" (student's title)</span>
+      <span slot="ja">「ぼくのロボット」（生徒のタイトル）</span>
+      <span slot="en_simple">"My robot"</span>
+    </T>
+  </figcaption>
+</figure>
+
+### <T><span slot="en">Handmade Wreaths & a Class Pet</span><span slot="ja">手作りリースとクラスのペット</span><span slot="en_simple">Wreaths and a Pet</span></T>
+
+<T>
+  <span slot="en">
+    The 1st graders also had wreaths on display, made from morning glory vines
+    they grew themselves. Even in Japan Christmas decorations come out right
+    after Halloween!
+  </span>
+  <span slot="ja">
+    1年生は、自分たちで育てたアサガオのつるで作ったリースも飾っていました。日本でも、ハロウィンのすぐ後にクリスマスの飾りが出てくるんですね！
+  </span>
+  <span slot="en_simple">
+    They grew plants called "vines". Then they made wreaths! They are for
+    Christmas.
+  </span>
+</T>
+
+<figure>
+  ![Handmade vine wreaths hanging on the classroom wall](../../assets/images/blog/first-second-grader-creations/morning-glory-wreaths.jpg)
+  <figcaption>
+    <T>
+      <span slot="en">Handmade wreaths on display</span>
+      <span slot="ja">飾られている手作りリース</span>
+      <span slot="en_simple">Handmade wreaths</span>
+    </T>
+  </figcaption>
+</figure>
+
+<T>
+  <span slot="en">
+    I also grabbed a picture of one of the class pets, this fish (name unknown).
+    Which leads perfectly into the 2nd graders' works.
+  </span>
+  <span slot="ja">
+    クラスのペットの一匹であるこの魚（名前は不明）の写真も撮りました。そしてこれが、2年生の作品へと完璧につながります。
+  </span>
+  <span slot="en_simple">
+    This fish is a class pet. I don't know its name. Now I will show you more
+    fish.
+  </span>
+</T>
+
+<figure>
+  ![A white and orange goldfish swimming in a classroom tank](../../assets/images/blog/first-second-grader-creations/class-pet-goldfish.jpg)
+  <figcaption>
+    <T>
+      <span slot="en">One of the class pets</span>
+      <span slot="ja">クラスのペットの一匹</span>
+      <span slot="en_simple">Class pet</span>
+    </T>
+  </figcaption>
+</figure>
+
+## <T><span slot="en">2nd Graders' Creations</span><span slot="ja">2年生の作品</span><span slot="en_simple">2nd Graders' Art</span></T>
+
+### <T><span slot="en">Paper Fish</span><span slot="ja">紙の魚</span><span slot="en_simple">Paper Fish</span></T>
+
+<T>
+  <span slot="en">
+    That's right, the 2nd graders made fish out of paper! Amazing!
+  </span>
+  <span slot="ja">
+    そうです、2年生は紙で魚を作ったのです！すごい！
+  </span>
+  <span slot="en_simple">
+    The 2nd graders made paper fish! Aren't they cool?
+  </span>
+</T>
+
+<figure>
+  ![A crumpled paper fish decorated with red paper and a blue and green tissue flower](../../assets/images/blog/first-second-grader-creations/paper-fish-tissue-flower.jpg)
+  <figcaption>
+    <T>
+      <span slot="en">"A fish that looks like my face" (student's title)</span>
+      <span slot="ja">「私のかおとにているお魚」（生徒のタイトル）</span>
+      <span slot="en_simple">"A fish like my face"</span>
+    </T>
+  </figcaption>
+</figure>
+
+<figure>
+  ![A crumpled paper fish with a big green tissue paper bow](../../assets/images/blog/first-second-grader-creations/paper-fish-green-bow.jpg)
+  <figcaption>
+    <T>
+      <span slot="en">"A fashion-loving fish" (student's title)</span>
+      <span slot="ja">「おしゃれずきの魚」（生徒のタイトル）</span>
+      <span slot="en_simple">"Fashion fish"</span>
+    </T>
+  </figcaption>
+</figure>
+
+### <T><span slot="en">Paper Cats</span><span slot="ja">紙のねこ</span><span slot="en_simple">Paper Cats</span></T>
+
+<T>
+  <span slot="en">
+    They also made cats! I love cats so it was a pleasant surprise to see these
+    paper masterpieces.
+  </span>
+  <span slot="ja">
+    ねこも作っていました！私はねこが大好きなので、これらの紙の傑作を見られてうれしい驚きでした。
+  </span>
+  <span slot="en_simple">
+    They made cats too! I love cats, so I was very happy!
+  </span>
+</T>
+
+<figure>
+  ![A crumpled paper cat with a red bow holding an orange tissue flower](../../assets/images/blog/first-second-grader-creations/paper-cat-flower.jpg)
+  <figcaption>
+    <T>
+      <span slot="en">"A flower for you" (student's title)</span>
+      <span slot="ja">「きみにお花どうぞ」（生徒のタイトル）</span>
+      <span slot="en_simple">"A flower for you"</span>
+    </T>
+  </figcaption>
+</figure>
+
+<figure>
+  ![A crumpled paper cat wearing a blue hat with pipe-cleaner whiskers](../../assets/images/blog/first-second-grader-creations/paper-cat-blue-hat.jpg)
+  <figcaption>
+    <T>
+      <span slot="en">"A gentle cat who wants to be friends" (student's title)</span>
+      <span slot="ja">「友だちとなかよくなりたいおだやかなねこ」（生徒のタイトル）</span>
+      <span slot="en_simple">"A friendly cat"</span>
+    </T>
+  </figcaption>
+</figure>
+
+### <T><span slot="en">Bonus Paper House</span><span slot="ja">おまけの紙の家</span><span slot="en_simple">Paper House</span></T>
+
+<T>
+  <span slot="en">
+    Finally, I'll leave you with this beautiful house that was perhaps
+    half-built when I took a picture. It's another project the 2nd graders made.
+    I was amazed it could actually stand! What an{" "}
+    <Explain meaning="an amazingly impressive building">architectural marvel</Explain>.
+  </span>
+  <span slot="ja">
+    最後に、写真を撮ったときはまだ半分できかけだったかもしれない、この美しい家をお見せします。これも2年生が作ったもう一つの作品です。ちゃんと自立していたことに驚きました！まさに建築の驚異ですね。
+  </span>
+  <span slot="en_simple">
+    Last is this newspaper house from the 2nd graders. It can stand up. The 2nd
+    graders are smart.
+  </span>
+</T>
+
+<figure>
+  ![A freestanding house built out of rolled and taped newspaper on the classroom floor](../../assets/images/blog/first-second-grader-creations/newspaper-house.jpg)
+  <figcaption>
+    <T>
+      <span slot="en">The students were hesitant to go inside for some reason</span>
+      <span slot="ja">なぜか中に入るのをためらっていた生徒たち</span>
+      <span slot="en_simple">Nobody wanted to go inside! Why not? I don't know!</span>
+    </T>
+  </figcaption>
+</figure>
+
+## <T><span slot="en">Extra Pictures</span><span slot="ja">おまけの写真</span><span slot="en_simple">More Pictures</span></T>
 
 <Gallery>
   <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7719.JPG)
+    ![More cardboard robots and a box car on the 1st graders' table](../../assets/images/blog/first-second-grader-creations/cardboard-robots-and-car.jpg)
+    <figcaption>
+      <T>
+        <span slot="en">More cardboard creations</span>
+        <span slot="ja">その他の段ボール作品</span>
+        <span slot="en_simple">More box art</span>
+      </T>
+    </figcaption>
   </figure>
   <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7720.JPG)
+    ![A cardboard camera made from snack and mask boxes](../../assets/images/blog/first-second-grader-creations/cardboard-camera.jpg)
+    <figcaption>
+      <T>
+        <span slot="en">"Camera" (student's title)</span>
+        <span slot="ja">「カメラ」（生徒のタイトル）</span>
+        <span slot="en_simple">"Camera"</span>
+      </T>
+    </figcaption>
   </figure>
   <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7721.JPG)
+    ![A paper fish with colorful tissue paper on its tail](../../assets/images/blog/first-second-grader-creations/paper-fish-colorful-tail.jpg)
+    <figcaption>
+      <T>
+        <span slot="en">Paper fish</span>
+        <span slot="ja">紙の魚</span>
+        <span slot="en_simple">Paper fish</span>
+      </T>
+    </figcaption>
   </figure>
   <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7722.JPG)
+    ![Close-up of crumpled paper fish](../../assets/images/blog/first-second-grader-creations/paper-fish-closeup.jpg)
+    <figcaption>
+      <T>
+        <span slot="en">Paper fish up close</span>
+        <span slot="ja">紙の魚のアップ</span>
+        <span slot="en_simple">Up close</span>
+      </T>
+    </figcaption>
   </figure>
   <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7725.JPG)
+    ![A paper fish decorated with colorful tissue paper stripes](../../assets/images/blog/first-second-grader-creations/paper-fish-colorful-stripes.jpg)
+    <figcaption>
+      <T>
+        <span slot="en">Colorful paper fish</span>
+        <span slot="ja">カラフルな紙の魚</span>
+        <span slot="en_simple">Colorful fish</span>
+      </T>
+    </figcaption>
   </figure>
   <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7726.JPG)
+    ![Two paper creatures side by side](../../assets/images/blog/first-second-grader-creations/paper-cat-and-rabbit.jpg)
+    <figcaption>
+      <T>
+        <span slot="en">"Cute baby cat" and "A rabbit who likes friends" (students' titles)</span>
+        <span slot="ja">「かわいいねこの子ども」と「友だちがすきウサギ」（生徒たちのタイトル）</span>
+        <span slot="en_simple">"Baby cat" and "Friendly rabbit"</span>
+      </T>
+    </figcaption>
   </figure>
   <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7727.JPG)
+    ![A smiling paper cat](../../assets/images/blog/first-second-grader-creations/paper-cat-korutan.jpg)
+    <figcaption>
+      <T>
+        <span slot="en">"Korutan-kun" (student's title)</span>
+        <span slot="ja">「こるたんくん」（生徒のタイトル）</span>
+        <span slot="en_simple">"Korutan-kun"</span>
+      </T>
+    </figcaption>
   </figure>
   <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7728.JPG)
+    ![A row of paper cats with colorful bows and a rainbow fish](../../assets/images/blog/first-second-grader-creations/paper-cats-and-rainbow-fish.jpg)
+    <figcaption>
+      <T>
+        <span slot="en">Paper cats and "Rainbow fish" (student's title)</span>
+        <span slot="ja">紙のねこと「にじいろの魚」（生徒のタイトル）</span>
+        <span slot="en_simple">Cats and "Rainbow fish"</span>
+      </T>
+    </figcaption>
   </figure>
   <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7731.JPG)
-  </figure>
-  <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7732.JPG)
-  </figure>
-  <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7733.JPG)
-  </figure>
-  <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7734.JPG)
-  </figure>
-  <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7735.JPG)
-  </figure>
-  <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7736.JPG)
-  </figure>
-  <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7737.JPG)
-  </figure>
-  <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7738.JPG)
-  </figure>
-  <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7739.JPG)
-  </figure>
-  <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7743.JPG)
-  </figure>
-  <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/DSCF7744.JPG)
-  </figure>
-  <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/IMG_2231.jpg)
-  </figure>
-  <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/IMG_3168.jpg)
-  </figure>
-  <figure>
-    ![](../../assets/images/blog/first-second-grader-creations/IMG_3173.jpg)
+    ![Two paper cats displayed on the table](../../assets/images/blog/first-second-grader-creations/paper-cats-table.jpg)
+    <figcaption>
+      <T>
+        <span slot="en">"A friend I made" (student's title)</span>
+        <span slot="ja">「わたしの作った友だち」（生徒のタイトル）</span>
+        <span slot="en_simple">"A friend I made"</span>
+      </T>
+    </figcaption>
   </figure>
 </Gallery>

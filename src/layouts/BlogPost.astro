@@ -258,10 +258,10 @@ const heroStyle = [
 			.last-updated-on {
 				font-style: italic;
 			}
-			.prose :global(figure) {
+			.prose :global(figure:not(.scrapbook-container figure)) {
 				margin: 1.8em 0 1.3em 0;
 			}
-			.prose :global(figure img) {
+			.prose :global(figure:not(.scrapbook-container figure) img) {
 				display: block;
 				margin: 0 auto;
 				border-radius: var(--radius-md);
@@ -269,7 +269,7 @@ const heroStyle = [
 				max-height: 600px;
 				width: auto;
 			}
-			.prose :global(figcaption) {
+			.prose :global(figcaption:not(.scrapbook-container figcaption)) {
 				margin-top: 0.75em;
 				font-size: 0.875em ;
 				color: rgb(var(--gray)) ;
@@ -280,20 +280,6 @@ const heroStyle = [
 			}
 			.prose :global(figcaption a) {
 				white-space: nowrap;
-			}
-			.prose :global(.scrapbook-container figure) {
-				margin: 0;
-			}
-			.prose :global(.scrapbook-container figure img) {
-				border-radius: 0;
-				box-shadow: none;
-				max-height: none;
-				width: 100%;
-			}
-			.prose :global(.scrapbook-container figure:hover img) {
-				width: auto;
-				max-height: 60vh;
-				box-shadow: 0 15px 40px rgba(0,0,0,0.4);
 			}
 			.prose[data-blog-content] :global(img:not([data-lightbox="off"])) {
 				cursor: zoom-in;

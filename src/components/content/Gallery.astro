@@ -22,6 +22,7 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    align-items: flex-start;
     gap: 20px;
   }
 
@@ -58,10 +59,10 @@
   .photo-card,
   .scrapbook-container figure {
     background: white;
-    padding: 12px 12px 30px 12px;
+    padding: 12px 12px 10px 12px;
     box-shadow: 2px 4px 12px rgba(0,0,0,0.2);
     width: 180px;
-    height: 262px;
+    min-height: 262px;
 
     display: flex;
     flex-direction: column;
@@ -87,6 +88,16 @@
     margin: 0;
   }
 
+  /* MDX wraps markdown images inside <p>; strip .prose's 2em bottom margin
+     and hold the 1:1 photo slot so hovering (which lifts <img> to absolute)
+     cannot collapse the card height and cause layout jump/flicker. */
+  .scrapbook-container figure p {
+    margin: 0;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    flex-shrink: 0;
+  }
+
   .photo-card img,
   .scrapbook-container figure img {
     width: 100%;
@@ -103,23 +114,23 @@
     backface-visibility: hidden;
   }
 
+  /* Keep captions in normal flex flow inside the polaroid chin so multi-line
+     text can never bleed up into the image. */
   .scrapbook-container figcaption {
-     position: absolute;
-     bottom: 10px;
-     left: 8px;
-     right: 8px;
+     display: block;
+     width: 100%;
+     margin-top: auto;
+     margin-bottom: auto;
+     padding: 8px 2px 0 2px;
      text-align: center;
 
      font-family: "Patrick Hand", "Bradley Hand", "Comic Sans MS", cursive;
-     font-size: 0.95em;
+     font-size: 0.9em;
+     font-style: normal;
+     font-weight: 400;
      color: #3a3a3a;
-     line-height: 1.1;
+     line-height: 1.2;
 
-     margin-top: 0;
-     overflow: hidden;
-     display: -webkit-box;
-     -webkit-box-orient: vertical;
-     -webkit-line-clamp: 2;
      transition: opacity 0.4s;
   }
 
@@ -224,10 +235,15 @@
 
       width: 90vw;
       max-width: none;
+      min-height: 0;
       height: auto;
 
       padding: 6px 6px 10px 6px;
       z-index: 1000;
+    }
+
+    .scrapbook-container figure:hover p {
+      aspect-ratio: auto;
     }
 
     .photo-card:hover img,
@@ -250,14 +266,8 @@
     .photo-card:hover figcaption,
     .scrapbook-container figure:hover figcaption {
       opacity: 1;
-      position: static;
       width: 100%;
       margin-top: 10px;
-      max-height: none;
-      overflow: visible;
-      -webkit-line-clamp: unset;
-      display: block;
-      white-space: normal;
       padding: 0 10px;
     }
   }

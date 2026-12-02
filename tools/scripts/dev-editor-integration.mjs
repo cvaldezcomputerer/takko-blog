@@ -37,6 +37,15 @@ export default function devEditor() {
         ) => {
           const [url, query = ""] = (req.url || "").split("?");
 
+          // Cloudflare's compile-mode dev `/_image` endpoint sends `immutable`
+          // and persists responses in `.wrangler/state/v3/cache` keyed by URL.
+          // Bust that cache with the file's mtime and send `no-store` so
+          // in-place photo edits show up immediately on reload.
+          if (url === "/_image" || url.startsWith("/_image/")) {
+            bustDevImageCache(req, res, query);
+            return next();
+          }
+
           // Before/after page for trial image edits (see dev-image-compare.mjs).
           if (handleImageCompare(req, res)) return;
 
@@ -73,6 +82,57 @@ export default function devEditor() {
       },
     },
   };
+}
+
+/**
+ * Override Cloudflare's `immutable` Cache-Control and persistent Miniflare
+ * `caches.default` on `/_image` in `astro dev` so editing a photo in-place
+ * with the same filename and dimensions shows up immediately on reload
+ * (production builds are unaffected).
+ * @param {import('node:http').IncomingMessage} req
+ * @param {import('node:http').ServerResponse} res
+ * @param {string} query
+ */
+function bustDevImageCache(req, res, query) {
+  // Append the source file's mtime to req.url so workerd's `caches.default`
+  // (persisted under `.wrangler/state/v3/cache/`) misses whenever the file
+  // changes on disk.
+  const href = new URLSearchParams(query).get("href") ?? "";
+  if (href.startsWith("/@fs/")) {
+    const filePath = href.slice("/@fs".length).split("?")[0];
+    try {
+      const mtime = Math.round(fs.statSync(filePath).mtimeMs);
+      req.url = `${req.url}&_mtime=${mtime}`;
+    } catch { /* file missing or unreadable: let Astro handle it */ }
+  }
+
+  const origSetHeader = res.setHeader.bind(res);
+  res.setHeader = (name, value) => {
+    if (String(name).toLowerCase() === "cache-control") {
+      return origSetHeader(name, "no-store");
+    }
+    return origSetHeader(name, value);
+  };
+
+  const origWriteHead = res.writeHead.bind(res);
+  res.writeHead = /** @type {typeof res.writeHead} */ ((status, ...args) => {
+    const last = args[args.length - 1];
+    if (last && typeof last === "object") {
+      if (Array.isArray(last)) {
+        for (let i = 0; i < last.length; i += 2) {
+          if (String(last[i]).toLowerCase() === "cache-control") last[i + 1] = "no-store";
+        }
+      } else {
+        for (const key of Object.keys(last)) {
+          if (key.toLowerCase() === "cache-control") {
+            /** @type {Record<string, any>} */ (last)[key] = "no-store";
+          }
+        }
+      }
+    }
+    origSetHeader("Cache-Control", "no-store");
+    return origWriteHead(status, .../** @type {[any]} */ (args));
+  });
 }
 
 /** @param {import('node:http').IncomingMessage} req @returns {Promise<any>} */
