@@ -144,11 +144,12 @@ html {
   font-style: normal;
   font-display: swap;
 }
-/* Handwriting font for scrapbook captions (Gallery). Not preloaded — only
-   downloads on pages that actually render a caption that uses it. */
+/* Andika (SIL): built for beginning readers. Single-story a/g and distinct
+   I/l/1, so captions stay easy for English learners. Gallery captions and the TOC;
+   not preloaded, so it downloads only on pages that render one. */
 @font-face {
-  font-family: "Patrick Hand";
-  src: url("/fonts/patrick-hand-regular.woff2") format("woff2");
+  font-family: "Andika";
+  src: url("/fonts/andika-regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;

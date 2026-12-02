@@ -124,20 +124,19 @@
      padding: 8px 2px 0 2px;
      text-align: center;
 
-     font-family: "Patrick Hand", "Bradley Hand", "Comic Sans MS", cursive;
-     font-size: 0.9em;
+     font-family: "Andika", "Atkinson", sans-serif;
+     font-size: 0.88em;
      font-style: normal;
      font-weight: 400;
      color: #3a3a3a;
-     line-height: 1.2;
+     line-height: 1.3;
 
      transition: opacity 0.4s;
   }
 
   .scrapbook-container figcaption [data-lang-content="ja"] {
-    /* Japanese has no handwriting face here — fall back to the body font
-       so it stays legible at the larger caption size. */
-    font-family: "Atkinson", sans-serif;
+    /* Andika has no Japanese glyphs, so these fall back to the system
+       Japanese font; kanji read denser, so step the size down a little. */
     font-size: 0.82em;
     line-height: 1.25;
   }
